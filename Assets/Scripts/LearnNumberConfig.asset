@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33b891e9d1b5ea54caf4113ae0421fca, type: 3}
+  m_Name: LearnNumberConfig
+  m_EditorClassIdentifier: 
+  pages:
+  - number: 1
+    word: satu
+    titleText: Ini angka satu!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 2513481267469361552, guid: 2f538323e66aaf84d88ddefdaa80f605, type: 3}
+  - number: 2
+    word: dua
+    titleText: Ini angka dua!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 649341212246095033, guid: 145b4efcb3e872846b583f7660394c63, type: 3}
+  - number: 3
+    word: tiga
+    titleText: Ini angka tiga!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 3894996644459466334, guid: 860691703cf5fe540b4e27f6d6e177b9, type: 3}
+  - number: 4
+    word: empat
+    titleText: Ini angka empat!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 5738018783449332293, guid: fe0270b2fb43fb54bb8379188a18edb8, type: 3}
+  - number: 5
+    word: lima
+    titleText: Ini angka lima!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 5726702360350547832, guid: 0be08aedfe254c242ac231fd9d818b8a, type: 3}
+  - number: 6
+    word: enam
+    titleText: Ini angka enam!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 851217795387444533, guid: b041992c6ebc5054aa651b4bf36ee408, type: 3}
+  - number: 7
+    word: tujuh
+    titleText: Ini angka tujuh!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 1158238729423225147, guid: 1cf4af075bb38d549a4cddd787b4148f, type: 3}
+  - number: 8
+    word: delapan
+    titleText: Ini angka delapan!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 1806054692269294525, guid: b7e887c4dc878004590ee9c640ca98f4, type: 3}
+  - number: 9
+    word: sembilan
+    titleText: Ini angka sembilan!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 6495748155110952619, guid: 83f0d04cfd455eb49a4c0048fe8a162c, type: 3}
+  - number: 10
+    word: sepuluh
+    titleText: Ini angka sepuluh!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 5943510269785073772, guid: a96a453005330434681ed1c394d7b283, type: 3}
+  - number: 11
+    word: sebelas
+    titleText: Ini angka sebelas!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 0}
+  - number: 12
+    word: dua belas
+    titleText: Ini angka dua belas!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 0}
+  - number: 13
+    word: tiga belas
+    titleText: Ini angka tiga belas!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 0}
+  - number: 14
+    word: empat belas
+    titleText: Ini angka empat belas!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 0}
+  - number: 15
+    word: lima belas
+    titleText: Ini angka lima belas!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 0}
+  - number: 16
+    word: enam belas
+    titleText: Ini angka enam belas!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 0}
+  - number: 17
+    word: tujuh belas
+    titleText: Ini angka tujuh belas!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 0}
+  - number: 18
+    word: delapan belas
+    titleText: Ini angka delapan belas!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 0}
+  - number: 19
+    word: sembilan belas
+    titleText: Ini angka sembilan belas!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 0}
+  - number: 20
+    word: dua puluh
+    titleText: Ini angka dua puluh!
+    subtitleText: 
+    bigNumberSprite: {fileID: 0}
+    pagePrefab: {fileID: 0}
+  paudMaxNumber: 10
+  tkMaxNumber: 10

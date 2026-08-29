@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01e405832ee5f734984ed0a58693e753, type: 3}
+  m_Name: DataSoalMonkey
+  m_EditorClassIdentifier: 
+  questions:
+  - questionType: Mengenal Angka
+    questionText: Ini angka berapa?
+    correctAnswer: 2
+    questionImage: {fileID: 6937817954938267909, guid: aca49ef3ba519bc4cb5a09e7d4069c8f, type: 3}
+    objectSprite: {fileID: 0}
+    objectCount: 0
+    questionAudio: {fileID: 8300000, guid: 8648ca7ec12666d4b99f4eeb290cffe8, type: 3}
+  - questionType: Mengenal Angka
+    questionText: Ini angka berapa?
+    correctAnswer: 6
+    questionImage: {fileID: 3465286685962602723, guid: 881b0877f403f694faa04136f1f538dc, type: 3}
+    objectSprite: {fileID: 0}
+    objectCount: 0
+    questionAudio: {fileID: 8300000, guid: 8648ca7ec12666d4b99f4eeb290cffe8, type: 3}
+  - questionType: Mengenal Angka
+    questionText: Ini angka berapa?
+    correctAnswer: 8
+    questionImage: {fileID: 8288426215254106694, guid: e71636f1882c9e549ad5ca781a1bce12, type: 3}
+    objectSprite: {fileID: 0}
+    objectCount: 0
+    questionAudio: {fileID: 8300000, guid: 8648ca7ec12666d4b99f4eeb290cffe8, type: 3}
+  - questionType: Mengenal Angka
+    questionText: Ini angka berapa?
+    correctAnswer: 9
+    questionImage: {fileID: 4113829005332862926, guid: 7398df5819930134d82fa800485fb3aa, type: 3}
+    objectSprite: {fileID: 0}
+    objectCount: 0
+    questionAudio: {fileID: 8300000, guid: 8648ca7ec12666d4b99f4eeb290cffe8, type: 3}
+  - questionType: Hitung Benda
+    questionText: Ada berapa apel di bawah ini?
+    correctAnswer: 3
+    questionImage: {fileID: 0}
+    objectSprite: {fileID: -738096060835035361, guid: f5fa84af556e18b46a69f8e27012c770, type: 3}
+    objectCount: 3
+    questionAudio: {fileID: 8300000, guid: c5ebf0f9719770d4282509fec9323cff, type: 3}
+  - questionType: Hitung Benda
+    questionText: Ada berapa apel di bawah ini?
+    correctAnswer: 4
+    questionImage: {fileID: 0}
+    objectSprite: {fileID: -738096060835035361, guid: f5fa84af556e18b46a69f8e27012c770, type: 3}
+    objectCount: 4
+    questionAudio: {fileID: 8300000, guid: c5ebf0f9719770d4282509fec9323cff, type: 3}
+  - questionType: Hitung Benda
+    questionText: Ada berapa apel di bawah ini?
+    correctAnswer: 5
+    questionImage: {fileID: 0}
+    objectSprite: {fileID: -738096060835035361, guid: f5fa84af556e18b46a69f8e27012c770, type: 3}
+    objectCount: 5
+    questionAudio: {fileID: 8300000, guid: c5ebf0f9719770d4282509fec9323cff, type: 3}
+  - questionType: Hitung Benda
+    questionText: Ada berapa apel di bawah ini?
+    correctAnswer: 7
+    questionImage: {fileID: 0}
+    objectSprite: {fileID: -738096060835035361, guid: f5fa84af556e18b46a69f8e27012c770, type: 3}
+    objectCount: 7
+    questionAudio: {fileID: 8300000, guid: c5ebf0f9719770d4282509fec9323cff, type: 3}
+  - questionType: Pilih Angka
+    questionText: Mana angka satu?
+    correctAnswer: 1
+    questionImage: {fileID: 0}
+    objectSprite: {fileID: 0}
+    objectCount: 0
+    questionAudio: {fileID: 8300000, guid: be0872848d9be864f9359eb321d79666, type: 3}
+  - questionType: Pilih Angka
+    questionText: Mana angka lima?
+    correctAnswer: 5
+    questionImage: {fileID: 0}
+    objectSprite: {fileID: 0}
+    objectCount: 0
+    questionAudio: {fileID: 8300000, guid: f239bc1e2f44b574b85205a308a042b3, type: 3}
+  - questionType: Pilih Angka
+    questionText: Mana angka tujuh?
+    correctAnswer: 7
+    questionImage: {fileID: 0}
+    objectSprite: {fileID: 0}
+    objectCount: 0
+    questionAudio: {fileID: 8300000, guid: 8b629292335670c479352e60f5a52153, type: 3}
+  - questionType: Pilih Angka
+    questionText: Mana angka sepuluh?
+    correctAnswer: 10
+    questionImage: {fileID: 0}
+    objectSprite: {fileID: 0}
+    objectCount: 0
+    questionAudio: {fileID: 8300000, guid: 1af845b27fd45d141a94b0e2ff7e8e9d, type: 3}
