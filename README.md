@@ -153,7 +153,9 @@ The final application was successfully built as an Android APK and implemented w
 This project was developed as an educational game research and development project. The evaluation results were obtained within a limited research scope and should not be interpreted as evidence of general learning effectiveness.
 
 ## Author
+## Copyright
 
-**Wisnu Arya Pradipta**
+Copyright © 2026 Wisnu Arya Pradipta and Sheila Nurul Huda, S.Kom., M.Cs.
 
-Solo Game Developer & Software Developer
+This project is an undergraduate thesis project developed by Wisnu Arya Pradipta.
+The copyright is jointly held by the individuals stated above.
